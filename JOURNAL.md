@@ -1,4 +1,4 @@
-# 18 dec 18, 2026
+# 18 dec 18, 2026: 2h
 
 I came up with this idea, and I foundn some inspo online, see ![](doc/journal/inspo/1.png)  ![](doc/journal/inspo/2.png)  ![](doc/journal/inspo/3.png)
 
