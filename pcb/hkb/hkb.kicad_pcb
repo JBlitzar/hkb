@@ -34,6 +34,47 @@
 		(45 "User.4" user)
 	)
 	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(color "Black")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(color "Black")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
 		(pad_to_mask_clearance 0)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
@@ -50,6 +91,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -5616,7 +5658,7 @@
 	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "31764c1a-8b53-45ec-94ea-295493779627")
-		(at 113.49 34.57)
+		(at 112.98 34.58)
 		(descr "Cherry MX keyswitch, 1.00u, PCB mount, http://cherryamericas.com/wp-content/uploads/2014/12/mx_cat.pdf")
 		(tags "Cherry MX keyswitch 1.00u PCB")
 		(property "Reference" "SW5"
@@ -5908,7 +5950,7 @@
 	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "371b7c72-ed5e-4389-893a-391f6ad2f15c")
-		(at 94.02 34.57)
+		(at 93.93 34.58)
 		(descr "Cherry MX keyswitch, 1.00u, PCB mount, http://cherryamericas.com/wp-content/uploads/2014/12/mx_cat.pdf")
 		(tags "Cherry MX keyswitch 1.00u PCB")
 		(property "Reference" "SW4"
@@ -8284,13 +8326,13 @@
 	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "4af39a54-501e-458b-b9b2-87a1fad2a900")
-		(at 55.83 34.57)
+		(at 55.83 34.58)
 		(descr "Cherry MX keyswitch, 1.00u, PCB mount, http://cherryamericas.com/wp-content/uploads/2014/12/mx_cat.pdf")
 		(tags "Cherry MX keyswitch 1.00u PCB")
 		(property "Reference" "SW2"
 			(at -2.54 -2.794 0)
 			(layer "F.SilkS")
-			(uuid "2a5dc5be-6f84-4564-a860-90a293b8b1d8")
+			(uuid "1ce26f2d-edcc-4623-be76-7d4354b72275")
 			(effects
 				(font
 					(size 1 1)
@@ -8301,7 +8343,7 @@
 		(property "Value" "SW_Push"
 			(at -2.54 12.954 0)
 			(layer "F.Fab")
-			(uuid "127a7659-7b9a-44b3-8615-63717c591652")
+			(uuid "9f060983-4c3e-473e-a135-934368b69387")
 			(effects
 				(font
 					(size 1 1)
@@ -8314,7 +8356,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4e819894-7100-4c57-824d-549ca6ff0a4b")
+			(uuid "da406b80-c406-4a7f-b46d-eb1790087d8a")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -8327,7 +8369,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "e28719cd-1784-46cb-b43e-c5df34c16507")
+			(uuid "7e6d9764-1d73-4a1c-a2f2-9c96f81edbce")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -10670,7 +10712,7 @@
 	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "70f5eea4-315d-432d-937d-73c48aac40d7")
-		(at 158.54625 33.55)
+		(at 158.54625 34.58)
 		(descr "Cherry MX keyswitch, 1.00u, PCB mount, http://cherryamericas.com/wp-content/uploads/2014/12/mx_cat.pdf")
 		(tags "Cherry MX keyswitch 1.00u PCB")
 		(property "Reference" "SW18"
@@ -14526,7 +14568,7 @@
 	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "c791b510-b49d-4764-a4f4-2da7c4fa1363")
-		(at 132.48 34.47)
+		(at 132.03 34.58)
 		(descr "Cherry MX keyswitch, 1.00u, PCB mount, http://cherryamericas.com/wp-content/uploads/2014/12/mx_cat.pdf")
 		(tags "Cherry MX keyswitch 1.00u PCB")
 		(property "Reference" "SW6"
@@ -15116,7 +15158,7 @@
 		(property "Reference" "SW1"
 			(at -2.54 -2.794 0)
 			(layer "F.SilkS")
-			(uuid "4a533d5e-f498-4815-93ad-0e6c06eef580")
+			(uuid "681b3e61-9e19-40d7-bfd2-fe4806f89566")
 			(effects
 				(font
 					(size 1 1)
@@ -15127,7 +15169,7 @@
 		(property "Value" "SW_Push"
 			(at -2.54 12.954 0)
 			(layer "F.Fab")
-			(uuid "a1aca33f-a7ec-4ce3-b403-8cce9f9500bc")
+			(uuid "812b169b-14c5-426c-b554-4e848a7fcc11")
 			(effects
 				(font
 					(size 1 1)
@@ -15140,7 +15182,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "bf6d96d5-7aba-4090-80ba-1fa830c0c38c")
+			(uuid "9aa53379-a9f1-445a-b9e5-9bff2b780faf")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15153,7 +15195,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "5b807954-fb4c-4af8-a2ae-2253cd4e8164")
+			(uuid "dbd43822-c7be-4bac-bcb1-842d8a86fae2")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -15996,13 +16038,13 @@
 	(footprint "Button_Switch_Keyboard:SW_Cherry_MX_1.00u_PCB"
 		(layer "F.Cu")
 		(uuid "ec0a209e-25e4-47aa-b0e7-9874391cee24")
-		(at 74.97 34.57)
+		(at 74.88 34.58)
 		(descr "Cherry MX keyswitch, 1.00u, PCB mount, http://cherryamericas.com/wp-content/uploads/2014/12/mx_cat.pdf")
 		(tags "Cherry MX keyswitch 1.00u PCB")
 		(property "Reference" "SW3"
 			(at -2.54 -2.794 0)
 			(layer "F.SilkS")
-			(uuid "25cdb01b-aea1-49ab-ac09-2716bb79b067")
+			(uuid "4ec99ae4-df60-4bee-a21d-c9a022c08882")
 			(effects
 				(font
 					(size 1 1)
@@ -16013,7 +16055,7 @@
 		(property "Value" "SW_Push"
 			(at -2.54 12.954 0)
 			(layer "F.Fab")
-			(uuid "d8c1c4c5-4757-4545-b2b9-32cf0e929f7b")
+			(uuid "32c743b2-fb16-434a-9dc3-308ba93d0897")
 			(effects
 				(font
 					(size 1 1)
@@ -16026,7 +16068,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "1196230a-9f5a-49c0-b071-d6c3a6b9c6ea")
+			(uuid "69ea25bf-6a11-4da3-8c0a-8d3368c2302d")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16039,7 +16081,7 @@
 			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "4c138d91-a244-4588-9731-448c73703c9e")
+			(uuid "2f7d823c-3213-4940-ba14-e95123a550d8")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17192,6 +17234,190 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "33fe55a8-dd4e-4cef-bbac-aea80b4a9087")
+	)
+	(segment
+		(start 171.85 66.2)
+		(end 169.08868 66.2)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW2")
+		(uuid "06ad540b-fcbe-41d9-ae7c-266fc36dc3ee")
+	)
+	(segment
+		(start 173.55 64.5)
+		(end 171.85 66.2)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW2")
+		(uuid "2712da1e-6512-41b2-838c-24016b941cf8")
+	)
+	(segment
+		(start 178 35.14)
+		(end 176.86863 35.14)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW2")
+		(uuid "45aa85f1-6f05-4782-aeca-20b962dbb13c")
+	)
+	(segment
+		(start 169.08868 66.2)
+		(end 154 81.288679)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW2")
+		(uuid "48e86841-3ed6-443b-aa20-b6cae6861f44")
+	)
+	(segment
+		(start 173.55 38.45863)
+		(end 173.55 64.5)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW2")
+		(uuid "7930ea44-4cc3-403a-9128-aafdeede47c2")
+	)
+	(segment
+		(start 176.86863 35.14)
+		(end 173.55 38.45863)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW2")
+		(uuid "8e1f523c-c0ad-47a2-afb8-b7ad304f8e58")
+	)
+	(segment
+		(start 154 81.288679)
+		(end 154 86)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW2")
+		(uuid "a8312cd6-11c0-49fb-87d7-049115eabd19")
+	)
+	(segment
+		(start 172 86.46)
+		(end 172 87.81)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW3")
+		(uuid "48a56f6f-c318-4c7f-a856-9df9d3ec3f0f")
+	)
+	(segment
+		(start 174.55 83.91)
+		(end 172 86.46)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW3")
+		(uuid "b361ad8b-1a9b-4420-870c-61c043a1faba")
+	)
+	(segment
+		(start 178 37.68)
+		(end 176.86863 37.68)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW3")
+		(uuid "bd8cc3cc-d4f1-4be2-abb0-dbc4e06331d4")
+	)
+	(segment
+		(start 174.55 39.99863)
+		(end 174.55 83.91)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW3")
+		(uuid "dbd49a9d-259d-4551-9220-57c75b2de43a")
+	)
+	(segment
+		(start 176.86863 37.68)
+		(end 174.55 39.99863)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW3")
+		(uuid "eb89f794-a0cf-48fd-9194-eeb8c990f196")
+	)
+	(segment
+		(start 195.78 27.52)
+		(end 195.78 30.06)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "Net-(A1-VBUS)")
+		(uuid "45af395e-acc5-4f71-ad2e-2a90cbe8fd38")
+	)
+	(segment
+		(start 164.30625 40.41375)
+		(end 177.2 27.52)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW0")
+		(uuid "1401d00b-d1f3-4dcd-8b97-96a74c5576f7")
+	)
+	(segment
+		(start 164.30625 43.62)
+		(end 140 43.62)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW0")
+		(uuid "58c90dbc-f95c-4d4c-951e-05213244934d")
+	)
+	(segment
+		(start 140 43.62)
+		(end 139 44.62)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW0")
+		(uuid "a80c1dcb-7880-4469-952d-fa9803e81840")
+	)
+	(segment
+		(start 177.2 27.52)
+		(end 178 27.52)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW0")
+		(uuid "acaeac12-57e6-4da9-b646-a73f3a758f06")
+	)
+	(segment
+		(start 164.30625 43.62)
+		(end 164.30625 40.41375)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW0")
+		(uuid "da315482-5476-41a1-8dd9-9907add63861")
+	)
+	(segment
+		(start 139 44.62)
+		(end 42.09 44.62)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW0")
+		(uuid "dfe49860-2c61-40ca-989f-4e140d1e323f")
+	)
+	(segment
+		(start 177.16413 30.06)
+		(end 172.2 35.02413)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW1")
+		(uuid "0d796285-9818-4180-8086-308b5dfeca01")
+	)
+	(segment
+		(start 172.2 63.8)
+		(end 171 65)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW1")
+		(uuid "6c552e64-dde6-487a-b663-b9ef0b661447")
+	)
+	(segment
+		(start 172.2 35.02413)
+		(end 172.2 63.8)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW1")
+		(uuid "7ed56e09-a8ea-4250-b8e1-a7a14bc2e13a")
+	)
+	(segment
+		(start 178 30.06)
+		(end 177.16413 30.06)
+		(width 0.4)
+		(layer "F.Cu")
+		(net "ROW1")
+		(uuid "97b3a902-492a-4213-9178-7a9735e538ee")
 	)
 	(embedded_fonts no)
 )
