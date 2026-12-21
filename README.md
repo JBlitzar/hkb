@@ -2,6 +2,8 @@
 
 half keyboard.
 
+![](doc/journal/cad1.png)
+
 I already own a normal keyboard. I thought it'd be cool-looking to be able to type with one hand.[^kunin] There are some layouts like [artsey](https://artsey.io/) and variants that use just eight keys. But you need to learn them, which is annoying, and after plateauing after 2-3 months of focused practice you still only get like 50wpm! 
 
 [^kunin]: like kunin. It seems way cooler to do this with one hand rather than two. And who knows, maybe I'll start autotranscribing poems from the void lol [Kunin, Aaron. "Note on Method." The Sore Throat and Other Poems, Fence Books, 2010.](https://www.cutbankonline.org/reviews/2011/02/the-sore-throat-and-other-poems-by-aaron-kunin#:~:text=The%20preface%20to%20this%20work)
