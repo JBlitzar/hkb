@@ -54,9 +54,3 @@ Fabrication outputs in [pcb/hkb/production](pcb/hkb/production)
 |1N4148 diodes     |   |22      |           |     |
 |MX stabilizers    |   |3       |           |1x 4u (space), 2x 2u |
 |PCB + shipping (JLC)| |1       |           |     |
-
-Regenerate the README images after a PCB/schematic change:
-
-```bash
-make readme
-```
