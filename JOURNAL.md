@@ -16,7 +16,7 @@ and laid out the pcb.
 ![](doc/journal/layout1.png)
 
 
-# 21 dec, 2026: 2h
+# 21 dec, 2026: 3h
 
 Finished up precision-aligning the switches and diodes. it was kind of annoying but whatever.
 
@@ -38,3 +38,12 @@ routing's kind of (?) messy so I might redo just for aesthetics
 ok I rounded the traces and added a bit of silkscreen on the back. pcb is tentatively done but I might add a bit of polish here or there. 
 
 ![](doc/journal/round1.png)
+
+
+I did the cad. Technically onshape is out of date with old location for screw holes for H4, but it's whatever. It'll work in real life.
+
+![](doc/journal/cad1.png)
+
+![](doc/journal/cad2.png)
+
+![](doc/journal/cad3.png)
