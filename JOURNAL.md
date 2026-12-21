@@ -14,3 +14,21 @@ So I did the schematic
 and laid out the pcb.
 
 ![](doc/journal/layout1.png)
+
+
+# 21 dec, 2026: 2h
+
+Finished up precision-aligning the switches and diodes. it was kind of annoying but whatever.
+
+Then I added stabilizer, added models, and routed everything.
+
+![](doc/journal/routing1.png)
+
+
+![](doc/journal/3d1.png)
+
+oh also mounting holes
+
+silk's pretty simple but I plan on decorating.
+
+routing's kind of (?) messy so I might redo just for aesthetics
