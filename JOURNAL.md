@@ -32,3 +32,9 @@ oh also mounting holes
 silk's pretty simple but I plan on decorating.
 
 routing's kind of (?) messy so I might redo just for aesthetics
+
+...
+
+ok I rounded the traces and added a bit of silkscreen on the back. pcb is tentatively done but I might add a bit of polish here or there. 
+
+![](doc/journal/round1.png)
