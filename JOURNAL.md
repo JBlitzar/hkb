@@ -53,3 +53,4 @@ TODO:
  - update the cad from that (blah...)
  - ✅price out the BOM (probably all amazon)
  - firmware
+ - check readme reqs
