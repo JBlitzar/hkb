@@ -47,3 +47,9 @@ I did the cad. Technically onshape is out of date with old location for screw ho
 ![](doc/journal/cad2.png)
 
 ![](doc/journal/cad3.png)
+
+TODO:
+ - swap 4u for 2x2u or 6.25u, choose
+ - update the cad from that (blah...)
+ - ✅price out the BOM (probably all amazon)
+ - firmware

@@ -1,7 +1,8 @@
 Value,URL,Quantity,Price (USD),Notes
-Raspberry Pi Pico,,1,,
-MX switches,,22,,
-1N4148 diodes,,22,,
-MX stabilizers,,3,,"1x 4u (space), 2x 2u"
-PCB + shipping (JLC),,1,,
-M3 screws,,4,,for the case
+Raspberry Pi Pico,https://www.amazon.com/Pi-Pico-Development-Integrated-MicroPython/dp/B0GH63DVFR/,1,8,cheaper from a distributor but all-amazon BOM saves on shipping
+switches kit,https://www.amazon.com/EPOMAKER-Silent-Mechanical-Keyboard-Switches/dp/B0G4W1GZ6H/,1,17,
+stabilizers kit,https://www.amazon.com/Stabilizers-Stabilizer-Replacement-Mechanical-Accessories/dp/B0C61X6DNX/,1,13,
+keycaps kit,https://www.amazon.com/YMDK-Keycaps-Keycap-Keyboard-Melody/dp/B0B6J15N65,1,24,
+1N4148 diodes,https://www.amazon.com/EEEEE-Switching-MILLIAMP-Electronic-Silicon/dp/B0FC289DVH/,22,6,
+PCB + shipping (JLC),N/A,1,25,
+M3 screws + nuts,N/A,4,0,for the case;already own
