@@ -25,7 +25,28 @@ Put M3 screws in the bottom, then put the pcb, then the top, then the keycaps
 
 ### Flashing firmware
 
-todo
+1. Download the latest [`hkb.uf2`](https://github.com/JBlitzar/hkb/releases/download/firmware/hkb.uf2)
+2. Hold BOOTSEL and plug in
+3. Drag `hkb.uf2` onto the drive
+
+To build and flash from source:
+
+```bash
+rustup target add thumbv6m-none-eabi
+cargo install flip-link cargo-make
+make flash
+```
+
+### Usage
+
+- Tap space for a space. Hold space to mirror.
+- Num: hold for numbers and symbols, tap to toggle. Hold Num and space for 6–0.
+- Cmd and Opt are the keys at the ends of the middle and bottom rows. Ctrl is a one-shot on Num + Cmd.
+- The keymap lives in [`firmware/keyboard.toml`](firmware/keyboard.toml).
+
+basically it's close-ish to the matias one, except for cmd and opt.
+
+![](doc/journal/inspo/1.png)
 
 ## Schematic and PCB
 

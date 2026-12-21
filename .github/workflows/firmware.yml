@@ -1,0 +1,53 @@
+name: firmware
+
+on:
+  push:
+    branches: [main]
+    paths: ["firmware/**", ".github/workflows/firmware.yml"]
+  pull_request:
+    paths: ["firmware/**", ".github/workflows/firmware.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: firmware-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: firmware
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: firmware
+
+      - name: Install toolchain and build tools
+        run: |
+          rustup show
+          cargo install --locked flip-link cargo-make cargo-binutils cargo-hex-to-uf2
+
+      - name: Build UF2
+        run: cargo make uf2 --release
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: hkb-firmware
+          path: firmware/hkb.uf2
+
+      - name: Publish latest firmware release
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete firmware --cleanup-tag --yes || true
+          gh release create firmware hkb.uf2 \
+            --target "$GITHUB_SHA" \
+            --title "Latest firmware" \
+            --notes "Built from ${GITHUB_SHA::7}."
