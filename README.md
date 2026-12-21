@@ -25,14 +25,37 @@ Put M3 screws in the bottom, then put the pcb, then the top, then the keycaps
 
 todo
 
-## Schematics
+## Schematic and PCB
 
-todo
+Fabrication outputs in [pcb/hkb/production](pcb/hkb/production)
 
-## PCB
+### Schematic
 
-todo
+![Schematic](docs/schematic.png)
+
+### PCB
+
+| F.cu | B.cu |
+| --- | --- |
+| ![](docs/pcb_front.png) | ![](docs/pcb_back.png) |
+
+### 3D renders
+
+| Front | Back |
+| --- | --- |
+| ![](docs/3d_front.png) | ![](docs/3d_back.png) |
 
 ## BOM
 
-todo
+|Value             |URL|Quantity|Price (USD)|Notes|
+|------------------|---|--------|-----------|-----|
+|Raspberry Pi Pico |   |1       |           |     |
+|MX switches       |   |22      |           |     |
+|1N4148 diodes     |   |22      |           |     |
+|MX stabilizers    |   |3       |           |1x 4u (space), 2x 2u |
+
+Regenerate the README images after a PCB/schematic change:
+
+```bash
+make readme
+```
